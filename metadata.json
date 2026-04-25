@@ -1,0 +1,8 @@
+{
+  "name": "HostFlow AI",
+  "description": "The ultimate AI-powered content studio for short-term rental hosts. Generate high-converting Airbnb listings, professional guest welcome letters, and immersive local guidebooks in seconds.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
