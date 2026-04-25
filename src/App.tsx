@@ -45,6 +45,7 @@ import {
 } from 'lucide-react';
 import { jsPDF } from 'jspdf';
 import { generateHostContent, generateImageForListing, generateMarketingPlan } from './services/geminiService';
+import { Analytics } from '@vercel/analytics/react';
 
 const App = () => {
   const { t, i18n } = useTranslation();
@@ -1544,6 +1545,7 @@ const PricingCard = ({ title, price, credits, features, buttonText, active, onCl
     >
       {buttonText}
     </button>
+    <Analytics />
   </div>
 );
 
